@@ -18,3 +18,15 @@ Tools and Technologies Used
 - Log Analysis: Windows Event Viewer
 - Scripting: PowerShell
 - Log Formats: CSV, EVTX, TXT
+Project Workflow
+
+1. Collect Windows security logs using Windows Event Viewer.
+2. Export the login events into CSV and EVTX formats.
+3. Use Python scripts to read and process the collected log files.
+4. Identify failed login attempts using Event ID 4625.
+5. Analyze login activities based on timestamps.
+6. Generate an attack timeline and investigation report.
+
+Working Principle
+
+The project collects Windows authentication logs and processes them using Python. It identifies failed login events, organizes security activities based on timestamps, and generates reports to support security investigation.
