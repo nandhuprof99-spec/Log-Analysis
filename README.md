@@ -51,3 +51,18 @@ python combined_log_analysis.py
 6. View the generated log analysis results and attack timeline reports.
 
 Note: Ensure the required log files are available in the correct folder before running the script.
+Results and Output
+
+- Successfully collected and processed Windows security log files.
+- Identified failed login attempts using Event ID 4625.
+- Organized security events based on timestamps.
+- Generated an attack timeline report.
+- Created investigation reports to support security analysis.
+
+Conclusion
+
+The project successfully demonstrates Windows security log analysis using Python. It helps identify failed login activities and organize security events into a timeline. This project provides practical knowledge of log analysis, digital forensics, and basic incident investigation.
+
+Future Scope
+
+The project can be enhanced by integrating real-time log monitoring, automated security alerts, graphical dashboards, and advanced suspicious activity detection techniques.
