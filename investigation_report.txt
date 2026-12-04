@@ -1,0 +1,25 @@
+DIGITAL FORENSIC INVESTIGATION REPORT
+
+Project Title:
+Log Analysis and Attack Timeline Reconstruction
+
+1. Objective:
+To analyze Windows authentication logs and identify repeated failed login attempts.
+
+2. Log Analysis:
+Total Log Entries: 5
+Successful Login Events: 1
+Failed Login Events: 3
+
+3. Suspicious Activity:
+Repeated failed login attempts detected for demo_user.
+
+4. Timeline:
+09:00 - Successful Login
+09:10 - Failed Login
+09:11 - Failed Login
+09:12 - Failed Login
+09:15 - User Logoff
+
+5. Conclusion:
+The analysis detected repeated failed login attempts by the same user. These events were arranged chronologically to support security investigation and incident response.

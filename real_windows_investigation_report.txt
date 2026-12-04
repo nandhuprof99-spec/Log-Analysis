@@ -1,0 +1,13 @@
+REAL WINDOWS LOG INVESTIGATION REPORT
+======================================
+
+Total Failed Login Events: 4
+
+FAILED LOGIN BY USER
+Nandhana A M: 4
+
+ATTACK TIMELINE
+10/26/2026 11:03:30 PM - Nandhana A M - Failed Login
+10/23/2026 10:18:30 PM - Nandhana A M - Failed Login
+10/23/2026 10:18:24 PM - Nandhana A M - Failed Login
+10/23/2026 10:18:19 PM - Nandhana A M - Failed Login
