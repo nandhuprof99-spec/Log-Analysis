@@ -66,3 +66,22 @@ The project successfully demonstrates Windows security log analysis using Python
 Future Scope
 
 The project can be enhanced by integrating real-time log monitoring, automated security alerts, graphical dashboards, and advanced suspicious activity detection techniques.
+Project Screenshots
+
+1. Python Code
+![Python Code](screenshots/screenshot1.png)
+
+2. Python Execution
+![Python Execution](screenshots/screenshot2.png)
+
+3. Windows Event Viewer
+![Event Viewer](screenshots/screenshot3.png)
+
+4. Failed Login Detection
+![Failed Login Detection](screenshots/screenshot4.png)
+
+5. Attack Timeline
+![Attack Timeline](screenshots/screenshot5.png)
+
+6. Investigation Report
+![Investigation Report](screenshots/screenshot6.png)
