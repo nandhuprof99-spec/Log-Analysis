@@ -30,3 +30,24 @@ Project Workflow
 Working Principle
 
 The project collects Windows authentication logs and processes them using Python. It identifies failed login events, organizes security activities based on timestamps, and generates reports to support security investigation.
+Installation and Execution
+
+Requirements
+
+- Python 3.x
+- Windows Operating System
+- Visual Studio Code
+
+Steps to Run
+
+1. Download or clone this GitHub repository.
+2. Open the project folder in Visual Studio Code.
+3. Make sure Python is installed.
+4. Open the VS Code terminal.
+5. Run the Python analysis script:
+
+python combined_log_analysis.py
+
+6. View the generated log analysis results and attack timeline reports.
+
+Note: Ensure the required log files are available in the correct folder before running the script.
